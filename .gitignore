@@ -1,0 +1,8 @@
+config.json
+*.zip
+*.spec
+*.user.js
+__pycache__/
+build/
+dist/
+.venv/

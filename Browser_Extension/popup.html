@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<style>
+  body { width: 300px; margin: 0; padding: 14px; font-family: "Segoe UI", sans-serif; font-size: 13px; background: #0f172a; color: #f8fafc; }
+  h3 { margin: 0 0 10px 0; font-size: 14px; border-bottom: 1px solid #334155; padding-bottom: 6px; }
+  .row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+  label { color: #cbd5e1; }
+  input { width: 76px; padding: 4px 6px; border: 1px solid #475569; border-radius: 4px; background: #1e293b; color: #fff; text-align: right; }
+  .btns { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 10px; }
+  button { padding: 6px 8px; border: none; border-radius: 4px; cursor: pointer; font-weight: 600; font-size: 12px; }
+  .btn-save { background: #2563eb; color: #fff; grid-column: span 2; }
+  .btn-mode { background: #334155; color: #f8fafc; }
+  .btn-stop { background: #dc2626; color: #fff; }
+  #msg { margin-top: 8px; font-size: 12px; color: #38bdf8; min-height: 16px; text-align: center; }
+</style>
+</head>
+<body>
+  <h3>Typing.com but Premium 參數設定</h3>
+  <div class="row"><label>當前速度 (WPM)</label><input id="wpm" type="number" min="5" max="250" value="30"></div>
+  <div class="row"><label>慢速預設 (F4)</label><input id="slow_wpm" type="number" min="5" max="250" value="20"></div>
+  <div class="row"><label>快速預設 (F7)</label><input id="fast_wpm" type="number" min="5" max="250" value="40"></div>
+  <div class="row"><label>加減速幅度 (F5/F6)</label><input id="step_wpm" type="number" min="1" max="50" value="1"></div>
+  <div class="row"><label>標點/大寫停頓 (秒)</label><input id="special_pause" type="number" min="0" max="30" step="0.1" value="1.0"></div>
+  <div class="row"><label>人機協作停手延遲 (秒)</label><input id="coop_delay" type="number" min="0.1" max="10" step="0.1" value="1.0"></div>
+  <div class="row"><label>速度隨機波動 (%)</label><input id="jitter_pct" type="number" min="0" max="80" value="22"></div>
+  <div class="btns">
+    <button class="btn-save" id="saveBtn">儲存並套用設定</button>
+    <button class="btn-mode" id="m1Btn">模式1：人機協作 (F1)</button>
+    <button class="btn-mode" id="m2Btn">模式2：機機協作 (F2)</button>
+    <button class="btn-mode" id="m3Btn">模式3：人人協作 (F3)</button>
+    <button class="btn-stop" id="stopBtn">暫停 (Esc)</button>
+  </div>
+  <div id="msg"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

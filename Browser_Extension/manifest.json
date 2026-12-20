@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Typing.com but Premium",
+  "version": "3.3",
+  "description": "F1/F2/F3 啟動與接續三種協作模式、F4-F7 速度控制、標點與大寫自動停頓、F8 顯示速度、Esc 暫停",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "http://127.0.0.1:8765/*",
+    "*://www.typing.com/*"
+  ],
+  "action": {
+    "default_title": "Typing.com but Premium 設定",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://www.typing.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
