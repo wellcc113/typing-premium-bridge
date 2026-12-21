@@ -1,8 +1,6 @@
-# Typing.com but Premium
+# Typing Premium
 
-下載 Typing.com Premium，不但全站零延遲輸入，還能隨時接續及背景協作。
-
-立即解鎖一切 Typing.com Premium 功能，包含人機協作、自動推進與任意鍵跟打三種模式，不受手速與打字錯誤干擾。
+升級 Typing Premium，帶給您零延遲、不受干擾的輸入體驗。
 
 ## 檔案結構
 
